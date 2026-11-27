@@ -1,0 +1,16 @@
+
+title: MACROLAB
+description: Laboratorio de Análisis Macroeconómico
+lang: es-AR
+theme: minima
+timezone: America/Argentina/Buenos_Aires
+
+header_pages:
+  - monitor.md
+  - coyuntura.md
+  - papers.md
+  - analisis.md
+  - metodologia.md
+  - sobre.md
+
+markdown: kramdown
