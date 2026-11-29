@@ -13,11 +13,10 @@ Cuando sube el riesgo país argentino, las causas y consecuencias no quedan limi
 
 ## ¿Qué mide el riesgo país?
 
-El Emerging Market Bond Index (EMBI, o, como lo conocemos en Argentina, Riesgo País) es una familia de índices elaborada por J.P. Morgan sobre el mercado de bonos soberanos, que mide la diferencia de rendimientos entre los bonos del tesoro estadounidense y los bonos soberanos de mercados emergentes nominados en dólares, como, por ejemplo, los argentinos. En general, dicho diferencial o spread se puede explicar por el riesgo de impago: los bonos del tesoro americano funcionan como “piso” dado que se los considera una referencia crediticia de bajo riesgo, mientras que los países emergentes necesitan obtener de alguna forma las divisas para repagar sus colocaciones de deuda a mediano o largo plazo. No es el único factor que explica el spread entre rendimientos: también influyen la seguridad jurídica del país, las condiciones financieras internacionales y la liquidez de los bonos, entre otras cosas. Cada punto básico de riesgo país representa 0,01 puntos porcentuales de diferencia de rendimiento con los bonos soberanos de referencia, es decir, con los bonos del tesoro estadounidense.
+El Emerging Market Bond Index (EMBI, o, como lo conocemos en Argentina, riesgo país) es una familia de índices elaborada por J.P. Morgan sobre el mercado de bonos soberanos, que mide la diferencia de rendimientos entre los bonos del tesoro estadounidense y los bonos soberanos de mercados emergentes nominados en dólares, como, por ejemplo, los argentinos. En general, dicho diferencial o spread se puede explicar por el riesgo de impago: los bonos del tesoro americano funcionan como “piso” dado que se los considera una referencia crediticia de bajo riesgo, mientras que los países emergentes necesitan obtener de alguna forma las divisas para repagar sus colocaciones de deuda a mediano o largo plazo. No es el único factor que explica el spread entre rendimientos: también influyen la seguridad jurídica del país, las condiciones financieras internacionales y la liquidez de los bonos, entre otras cosas. Cada punto básico de riesgo país representa 0,01 puntos porcentuales de diferencia de rendimiento con los bonos soberanos de referencia, es decir, con los bonos del tesoro estadounidense.
 
-Un Riesgo País más alto implica en general que el gobierno nacional debe endeudarse a tasas más altas. Muestra que, por un motivo u otro, los inversores privados solo están dispuestos a asumir el riesgo de prestarle al país por un interés lo suficientemente grande. Este indicador se define en el mercado financiero, es decir, las tasas internas de los bonos se mueven por la demanda, por lo que refleja en última instancia la disposición del mercado privado a brindar crédito al país.
+Un riesgo país más alto implica en general que el gobierno nacional debe endeudarse a tasas más altas. Muestra que, por un motivo u otro, los inversores privados solo están dispuestos a asumir el riesgo de prestarle al país por una compensación lo suficientemente grande. Este indicador se define en el mercado financiero, es decir, las tasas internas de los bonos se mueven por la demanda, por lo que refleja en última instancia la disposición del mercado privado a brindar crédito al país.
 
-Hasta acá, solo hablamos de cuestiones financieras. ¿Por qué este indicador es tan relevante para la economía real? A pesar de que no parezca, es un índice que nos dice muchas cosas acerca de la imagen macroeconómica del país.
 
 <iframe
   src="{{ '/assets/graficos/simulador-riesgo-pais.html' | relative_url }}"
@@ -27,6 +26,8 @@ Hasta acá, solo hablamos de cuestiones financieras. ¿Por qué este indicador e
   title="Simulador interactivo de riesgo país"
   loading="lazy">
 </iframe>
+
+Hasta acá, solo hablamos de cuestiones financieras. ¿Por qué este indicador es tan relevante para la economía real? A pesar de que no parezca, es un índice que nos dice muchas cosas acerca de la imagen macroeconómica del país.
 
 ## El acceso al financiamiento externo
 
@@ -47,6 +48,3 @@ El riesgo país no es solo un diferencial financiero ni es un concepto reservado
 ---
 
 *MACROLAB — Laboratorio de Análisis Macroeconómico.*
-
-*MACROLAB — Laboratorio de Análisis Macroeconómico.*
-
